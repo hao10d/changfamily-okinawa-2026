@@ -1005,6 +1005,7 @@ function renderDays(plan) {
         </div>
         <p class="drive-note"><b>租車提醒｜</b>${extra.drive}</p>
         <p class="stay-night">今晚住宿｜<b>${day.stay}</b></p>
+        ${currentPlan === "f" ? `<a class="day-checkin-link" href="#${index < 3 ? "checkin-north" : "checkin-naha"}">查看${index < 3 ? "北部" : "那霸"}飯店入住／退房資訊</a>` : ""}
       </div>
       <div class="day-gallery-head">
         <span>當日對應照片</span>

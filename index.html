@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#0c4951">
   <title>沖繩島嶼慢旅｜張家旅行社</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="styles.css?v=20261005-reservations-1">
+  <link rel="stylesheet" href="styles.css?v=20261021-checkin-1">
   <link rel="stylesheet" href="experience.css?v=20260929-2">
 </head>
 <body class="island-experience">
@@ -25,6 +25,7 @@
       <a href="#itinerary">每日行程</a>
       <a href="#hours-check">營業時間</a>
       <a href="#reservations">餐廳訂位</a>
+      <a href="#hotel-checkin">飯店入住</a>
       <a href="friends.html">晏齊婉瑜</a>
       <a href="#plan-matrix">行程總覽</a>
       <a href="#pace-check">節奏檢查</a>
@@ -56,6 +57,7 @@
     <a href="#itinerary"><b>01</b><span>每日行程<small>時間、車程、門票、購物提示</small></span></a>
     <a href="#hours-check"><b>時</b><span>營業時間核對<small>每天開門、關門與最後入場</small></span></a>
     <a href="#reservations"><b>訂</b><span>餐廳訂位<small>必訂、建議訂與現場候位</small></span></a>
+    <a href="#hotel-checkin"><b>住</b><span>飯店入住<small>日期、入住步驟、導航與停車</small></span></a>
     <a href="#plan-matrix"><b>02</b><span>主線總表<small>景點／美食／購物有沒有排</small></span></a>
     <a href="#pace-check"><b>03</b><span>節奏檢查<small>哪幾天偏滿、怎麼取捨</small></span></a>
     <a href="#plans"><b>04</b><span>住宿方案<small>周遊券與不推薦方案比較</small></span></a>
@@ -163,7 +165,45 @@
         <a href="#shopping-map"><span>05</span><b>購物伴手禮</b><small>推薦店與必買清單</small></a>
         <a href="#night-options"><span>06</span><b>深夜備案</b><small>Donki、宵夜、遊樂場</small></a>
         <a href="friends.html"><span>F</span><b>晏齊婉瑜</b><small>晚到路線、公車與計程車</small></a>
+        <a href="#hotel-checkin"><span>住</span><b>飯店入住</b><small>兩間飯店的到店與退房資訊</small></a>
       </div>
+    </section>
+
+    <section class="section-wrap hotel-checkin" id="hotel-checkin" aria-labelledby="hotel-checkin-title">
+      <div class="section-heading">
+        <div><p class="section-kicker">HOTEL CHECK-IN</p><h2 id="hotel-checkin-title">到飯店，直接看這裡。</h2></div>
+        <p>2026/10/21 核對訂房通知與入住頁面：主行程與目前可見日期一致，北部 3 晚＋那霸 2 晚，兩間飯店各 3 間房。北部另兩封通知的日期被郵件摺疊，待完整通知逐筆補核。所有時間均為日本時間。</p>
+      </div>
+      <p class="checkin-privacy">入住碼、入口密碼與專屬登記連結已另外整理成私人入住小抄，請在手機離線保留；公開網站不顯示這些資料。舊方案的北 2＋那霸 3 僅供比較，不是實際訂房。</p>
+      <div class="hotel-checkin-grid">
+        <article class="hotel-checkin-card" id="checkin-north">
+          <img src="assets/smile-smart-inn-churaumi.jpg?v=20260616-room-1" alt="北部スマイルスマートイン沖縄美ら海客房" loading="lazy">
+          <div class="hotel-checkin-body">
+            <span class="checkin-status">3 筆通知已收到 · 事前填寫進度待確認</span>
+            <h3>スマイルスマートイン<br>沖縄美ら海</h3>
+            <p class="checkin-dates">11/3（二）入住 → 11/6（五）退房 · 3 晚</p>
+            <dl><dt>可入住</dt><dd>15:00 起；行程預計 20:55–21:20 辦理</dd><dt>退房</dt><dd>11/6 主行程 08:45 出發；官網一般退房 10:00，訂單延退權益另依方案確認</dd><dt>地址</dt><dd>沖縄県国頭郡本部町山川46-1</dd><dt>停車</dt><dd>官網列免費停車場 35 格；兩台車依現場空位停放，不代表已保留車位</dd></dl>
+            <ol><li>開啟私人小抄的「北部」，準備三筆預約號碼與登入密碼。</li><li>飯店大門全天上鎖，依通知的入口密碼進入。</li><li>在現場平板分別輸入三筆預約號碼，依畫面完成入住；房號與房門解鎖資訊另依系統提供。</li></ol>
+            <p class="checkin-caution">不提供入住前／退房後行李寄放，也不代收宅配。15:00 前無法入住、沒有等候空間。事前資料可預填，也可當天辦理。</p>
+            <div class="checkin-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=スマイルスマートイン沖縄美ら海+沖縄県国頭郡本部町山川46-1" target="_blank" rel="noreferrer">導航到北部飯店</a><a href="https://smile-smart-inn.com/churaumi/" target="_blank" rel="noreferrer">飯店官網</a></div>
+          </div>
+        </article>
+        <article class="hotel-checkin-card" id="checkin-naha">
+          <img src="assets/alphabed-inn-east-room.jpg?v=20260618-room-1" alt="ALPHABED INN 那覇国際通りEAST 客房" loading="lazy">
+          <div class="hotel-checkin-body">
+            <span class="checkin-status is-ready">三間住宿者資料已填完 · 到店入住尚未辦理</span>
+            <h3>ALPHABED INN<br>那覇国際通りEAST</h3>
+            <p class="checkin-dates">11/6（五）入住 → 11/8（日）退房 · 2 晚</p>
+            <dl><dt>可入住</dt><dd>15:00–24:00；行程預計 20:05–20:30 辦理</dd><dt>退房</dt><dd>11/8 10:00 前；主行程 08:00–08:40 早餐、整理行李與退房</dd><dt>地址</dt><dd>沖縄県那覇市壺屋1-18-46（EAST，非 WEST）</dd><dt>停車</dt><dd>飯店沒有停車場；兩台車使用鄰近付費停車場，現場確認空位、車高與夜間費率</dd></dl>
+            <ul class="checkin-room-status"><li>官網：3 成人，資料 3/3 完成</li><li>一休：2 成人，資料 2/2 完成</li><li>一休：2 成人＋1 兒童，資料 3/3 完成</li></ul>
+            <ol><li>先停車並帶齊行李、護照，開啟私人小抄的「那霸」。</li><li>用各間 Checkin Code 在現場設備辦理，依畫面完成必要確認或與客服通話。</li><li>取得各間實際房號與房門解鎖資訊；頁面上的 TYPE A／203–903 並不是已分配房號。</li></ol>
+            <p class="checkin-caution">Pre Check-in 資料完成不等於已入住，也不等於已扣款。官網那間已扣款；一休兩間依 10/21 回報尚未扣款，實際決算日待訂單付款與取消條款確認。</p>
+            <div class="checkin-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=ALPHABED+INN+那覇国際通りEAST+那覇市壺屋1-18-46" target="_blank" rel="noreferrer">導航到那霸 EAST</a><a href="tel:08008880708">客服 0800-888-0708</a></div>
+            <p class="checkin-source">客服為日本國內免付費電話，海外 SIM 未必可撥；也可使用訂房訊息或現場平板求助。</p>
+          </div>
+        </article>
+      </div>
+      <p class="checkin-source">資料：家人提供的飯店通知、10/21 住宿者資料畫面；<a href="https://go-smile-hotel-chain.reservation.jp/ja/hotels/churaumi" target="_blank" rel="noreferrer">北部入住／退房時間</a>、<a href="https://alphabed-inn.jp/naha-east/access" target="_blank" rel="noreferrer">那霸停車資訊</a>、<a href="https://alphabed-inn.jp/naha-east/how-to-use" target="_blank" rel="noreferrer">那霸入住步驟</a>、<a href="https://alphabed-inn.jp/naha-east/services-facilities" target="_blank" rel="noreferrer">那霸服務資訊</a>。沒有代操作入住、退房或付款。</p>
     </section>
 
     <section class="intro section-wrap">
@@ -945,7 +985,7 @@
       <div>
         <p class="section-kicker">FLIGHT + HOTEL + CAR</p>
         <h2>沖繩6天5夜機＋酒＋租車＋過路費</h2>
-        <p class="cost-note">機票、住宿、租車與高速公路過路費用「算法／日幣／台幣」分開看；機票沒有日幣，日幣欄留空。住宿為實刷台幣，租車與過路費先以 ¥1≈NT$0.1975 暫估。</p>
+        <p class="cost-note">機票、住宿、租車與高速公路過路費用「算法／日幣／台幣」分開看；機票沒有日幣，日幣欄留空。北部與那霸官網房依提供的實刷台幣；一休兩間於 10/21 回報尚未扣款，台幣及含一休的小計／平均先沿用先前提供金額暫計，非已入帳金額。租車與過路費先以 ¥1≈NT$0.1975 暫估。</p>
       </div>
       <div class="cost-table-wrap" role="region" aria-label="沖繩6天5夜機酒租車花費明細" tabindex="0">
         <table class="cost-table">
@@ -1007,7 +1047,7 @@
               <th scope="row">雙人房｜ikyu</th>
               <td>2 間 × 2 晚</td>
               <td>¥26,640 × 2 = ¥53,280</td>
-              <td>NT$10,522 <span class="cost-meta">（NT$2,631／晚）</span></td>
+              <td>暫計 NT$10,522 <span class="cost-meta">（NT$2,631／晚）· 尚未扣款，入帳後更新</span></td>
             </tr>
             <tr class="cost-subtotal-row">
               <th scope="row">那霸住宿小計</th>
@@ -1231,8 +1271,8 @@
   <button class="back-to-top" id="backToTop" type="button" aria-label="回到頁面頂端">↑<span>TOP</span></button>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="trip-data.js?v=20261009-nago-2"></script>
-  <script src="app.js?v=20261009-nago-1"></script>
+  <script src="trip-data.js?v=20261021-checkin-1"></script>
+  <script src="app.js?v=20261021-checkin-1"></script>
   <script src="experience.js?v=20260929-1"></script>
 </body>
 </html>

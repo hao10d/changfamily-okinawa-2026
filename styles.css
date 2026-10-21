@@ -5826,3 +5826,32 @@ footer {
     text-align: center;
   }
 }
+/* Public arrival guide: keep credential-bearing material in the private handout. */
+.hotel-checkin { scroll-margin-top: 120px; }
+.hotel-checkin-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.hotel-checkin-card { min-width: 0; overflow: hidden; border: 1px solid #cbd8d5; border-radius: 22px; background: #fffefa; scroll-margin-top: 120px; }
+.hotel-checkin-card > img { display: block; width: 100%; height: 220px; object-fit: cover; }
+.hotel-checkin-body { padding: 26px; }
+.hotel-checkin-body h3 { margin: 14px 0; font-size: clamp(23px, 2.2vw, 31px); line-height: 1.4; overflow-wrap: anywhere; }
+.checkin-status { display: inline-block; color: #85451f; background: #fff0df; padding: 7px 10px; border-radius: 8px; font-size: 13px; line-height: 1.6; }
+.checkin-status.is-ready { color: #155950; background: #e7f2ed; }
+.checkin-dates { color: #0c4951; font-weight: 700; line-height: 1.7; }
+.hotel-checkin-body dl { display: grid; grid-template-columns: 4em minmax(0, 1fr); gap: 12px 10px; margin: 22px 0; line-height: 1.75; }
+.hotel-checkin-body dt { color: #7f4b33; font-weight: 700; }
+.hotel-checkin-body dd { margin: 0; overflow-wrap: anywhere; }
+.hotel-checkin-body ol, .checkin-room-status { padding-left: 1.4em; line-height: 1.85; }
+.hotel-checkin-body li + li { margin-top: 7px; }
+.checkin-privacy, .checkin-caution { padding: 16px; border-left: 3px solid #b36342; background: #f6eee3; line-height: 1.85; }
+.checkin-privacy { margin-bottom: 24px; }
+.checkin-source { font-size: 13px; line-height: 1.9; color: #526768; }
+.checkin-source a { text-decoration: underline; text-underline-offset: 3px; }
+.checkin-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.checkin-links a, .day-checkin-link { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 15px; border-radius: 9px; color: #fff; background: #0c4951; font-size: 15px; line-height: 1.5; text-decoration: none; }
+.checkin-links a:focus-visible, .day-checkin-link:focus-visible { outline: 3px solid #b36342; outline-offset: 3px; }
+@media (max-width: 760px) {
+  .hotel-checkin-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .hotel-checkin-body { padding: 20px; font-size: 16px; }
+  .hotel-checkin-card > img { height: 170px; }
+  .hotel-checkin-body dl { grid-template-columns: 3.5em minmax(0, 1fr); }
+  .checkin-links a { flex: 1 1 140px; }
+}
