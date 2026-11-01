@@ -93,17 +93,20 @@ test('screen and print render updated dinner details without the Chatan route', 
   assert.match(printed, /順路加點／替代方案/);
 });
 
-test('costs remove only the Chatan toll detour and keep seven-paying-person allocation', () => {
+test('costs include seven eSIMs and keep the Nago toll route and seven-person allocation', () => {
   const toll = Math.round(4100 * 0.1975);
-  const total = 67900 + 34621 + 20530 + toll;
+  const esim = 489 * 7;
+  const total = 67900 + 34621 + 20530 + toll + esim;
   assert.equal(toll, 810);
-  assert.equal(total, 123861);
-  assert.equal(Math.round(total / 7), 17694);
+  assert.equal(esim, 3423);
+  assert.equal(total, 127284);
+  assert.equal(Math.round(total / 7), 18183);
   assert.match(html, /約 ¥4,100/);
   assert.match(html, /估 NT\$810/);
-  assert.match(html, /估 NT\$123,861 ÷ 7 人/);
-  assert.match(html, /約 NT\$17,694／人/);
-  assert.doesNotMatch(html, /7,020|124,437|17,777/);
+  assert.match(html, /估 NT\$127,284 ÷ 7 人/);
+  assert.match(html, /約 NT\$18,183／人/);
+  assert.match(html, /<th scope="row">eSIM 卡<\/th>\s*<td>NT\$489 × 7 張<\/td>\s*<td class="cost-empty"><\/td>\s*<td>NT\$3,423<\/td>/);
+  assert.doesNotMatch(html, /7,020|124,437|17,777|123,861|17,694/);
 });
 
 test('other confirmed family dinners and six-day travel dates remain unchanged', () => {
