@@ -38,7 +38,7 @@
       <a href="#night-options">深夜備案</a>
       <a href="#souvenir-guide">伴手禮</a>
       <a href="#guide">自駕提醒</a>
-      <a href="#booking">機酒租車</a>
+      <a href="#booking">旅費明細</a>
       <a href="#sources">資料來源</a>
     </nav>
     <button class="print-button" id="openPrintDialog" type="button">列印行程</button>
@@ -73,7 +73,7 @@
     <a href="#souvenir-guide"><b>11</b><span>伴手禮清單<small>紅芋塔、雪鹽、黑糖、藥妝</small></span></a>
     <p class="mobile-nav-section-title">出發前</p>
     <a href="#guide"><b>12</b><span>自駕提醒<small>證件、取車、雨天備案</small></span></a>
-    <a href="#booking"><b>13</b><span>機酒租車<small>機票住宿租車平均每人</small></span></a>
+    <a href="#booking"><b>13</b><span>旅費明細<small>機票、住宿、租車、SIM 卡與人均費用</small></span></a>
     <a href="#sources"><b>14</b><span>資料來源<small>官方連結與票價來源</small></span></a>
     <button class="mobile-print-button" id="mobilePrintButton" type="button">列印完整行程</button>
   </nav>
@@ -197,7 +197,7 @@
             <dl><dt>可入住</dt><dd>15:00–24:00；行程預計 20:05–20:30 辦理</dd><dt>退房</dt><dd>11/8 10:00 前；主行程 08:00–08:40 早餐、整理行李與退房</dd><dt>地址</dt><dd>沖縄県那覇市壺屋1-18-46（EAST，非 WEST）</dd><dt>停車</dt><dd>飯店沒有停車場；兩台車使用鄰近付費停車場，現場確認空位、車高與夜間費率</dd></dl>
             <ul class="checkin-room-status"><li>官網：3 成人，資料 3/3 完成</li><li>一休：2 成人，資料 2/2 完成</li><li>一休：2 成人＋1 兒童，資料 3/3 完成</li></ul>
             <ol><li>先停車並帶齊行李、護照，開啟私人小抄的「那霸」。</li><li>用各間 Checkin Code 在現場設備辦理，依畫面完成必要確認或與客服通話。</li><li>取得各間實際房號與房門解鎖資訊；頁面上的 TYPE A／203–903 並不是已分配房號。</li></ol>
-            <p class="checkin-caution">Pre Check-in 資料完成不等於已入住，也不等於已扣款。官網那間已扣款；一休兩間依 10/21 回報尚未扣款，實際決算日待訂單付款與取消條款確認。</p>
+            <p class="checkin-caution">Pre Check-in 資料完成不等於已入住，也不等於已扣款。住宿實刷金額見<a href="#booking">旅費明細</a>。</p>
             <div class="checkin-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=ALPHABED+INN+那覇国際通りEAST+那覇市壺屋1-18-46" target="_blank" rel="noreferrer">導航到那霸 EAST</a><a href="tel:08008880708">客服 0800-888-0708</a></div>
             <p class="checkin-source">客服為日本國內免付費電話，海外 SIM 未必可撥；也可使用訂房訊息或現場平板求助。</p>
           </div>
@@ -983,18 +983,18 @@
 
     <section class="booking section-wrap" id="booking">
       <div>
-        <p class="section-kicker">FLIGHT + HOTEL + CAR + eSIM</p>
-        <h2>沖繩6天5夜機＋酒＋租車＋過路費＋eSIM</h2>
-        <p class="cost-note">機票、住宿、租車、高速公路過路費與 eSIM 用「算法／日幣／台幣」分開看；機票與 eSIM 以台幣計價，日幣欄留空。北部與那霸官網房依提供的實刷台幣；一休兩間於 10/21 回報尚未扣款，台幣及含一休的小計／平均先沿用先前提供金額暫計，非已入帳金額。租車與過路費先以 ¥1≈NT$0.1975 暫估。</p>
+        <p class="section-kicker">FLIGHT + HOTEL + CAR + SIM</p>
+        <h2>沖繩6天5夜機＋酒＋租車＋過路費＋SIM 卡</h2>
+        <p class="cost-note">台幣欄依已提供的金額列計。那霸住宿小計採兩筆實刷金額，OTS 租車與 ETC 採合併實刷金額。</p>
       </div>
-      <div class="cost-table-wrap" role="region" aria-label="沖繩6天5夜機酒租車與 eSIM 花費明細" tabindex="0">
+      <div class="cost-table-wrap" role="region" aria-label="沖繩6天5夜機酒租車與 SIM 卡花費明細" tabindex="0">
         <table class="cost-table">
           <thead>
             <tr>
               <th scope="col">項目</th>
               <th scope="col">算法</th>
               <th scope="col">日幣</th>
-              <th scope="col">台幣實刷／估</th>
+              <th scope="col">台幣</th>
             </tr>
           </thead>
           <tbody>
@@ -1024,95 +1024,58 @@
               <td>NT$17,762 <span class="cost-meta">平均每間 NT$1,974／晚</span></td>
             </tr>
             <tr class="cost-group"><th colspan="4">11/6–11/8｜アルファベッドイン那覇国際通りEAST｜共兩晚</th></tr>
-            <tr class="cost-note-row">
-              <th scope="row">全用官網</th>
-              <td>3 間房 × 2 晚；官網三人房同雙人房價</td>
-              <td>¥31,680 × 3 = ¥95,040；混合式省 ¥10,080</td>
-              <td>估 NT$19,011 <span class="cost-meta">（NT$3,169／晚）</span>；混合式省 NT$2,152</td>
-            </tr>
-            <tr class="cost-note-row">
-              <th scope="row">全用 ikyu</th>
-              <td>三人房加價 + 雙人房 2 間</td>
-              <td>¥36,180 + ¥26,640 × 2 = ¥89,460；混合式省 ¥4,500</td>
-              <td>NT$17,667 <span class="cost-meta">（NT$2,945／晚）</span>；混合式省 NT$808</td>
-            </tr>
-            <tr class="cost-group"><th colspan="4">最後採用混合式｜三人房官網、雙人房 ikyu</th></tr>
-            <tr>
-              <th scope="row">三人房｜官網</th>
-              <td>1 間 × 2 晚</td>
-              <td>¥31,680</td>
-              <td>NT$6,337 <span class="cost-meta">（NT$3,169／晚）</span></td>
-            </tr>
-            <tr>
-              <th scope="row">雙人房｜ikyu</th>
-              <td>2 間 × 2 晚</td>
-              <td>¥26,640 × 2 = ¥53,280</td>
-              <td>暫計 NT$10,522 <span class="cost-meta">（NT$2,631／晚）· 尚未扣款，入帳後更新</span></td>
+            <tr class="cost-subtotal-row">
+              <th scope="row">那霸住宿已知小計</th>
+              <td>NT$6,337 × 1 + NT$5,635 × 1</td>
+              <td class="cost-empty"></td>
+              <td>NT$11,972</td>
             </tr>
             <tr class="cost-subtotal-row">
-              <th scope="row">那霸住宿小計</th>
-              <td>3 間房 × 2 晚</td>
-              <td>¥84,960</td>
-              <td>NT$16,859 <span class="cost-meta">平均每間 NT$2,810／晚</span></td>
-            </tr>
-            <tr class="cost-subtotal-row">
-              <th scope="row">住宿小計</th>
+              <th scope="row">住宿已知小計</th>
               <td>北部住宿 + 那霸住宿</td>
-              <td>¥85,200 + ¥84,960 = ¥170,160</td>
-              <td>NT$34,621</td>
+              <td class="cost-empty"></td>
+              <td>NT$29,734</td>
             </tr>
-            <tr class="cost-group"><th colspan="4">11/3–11/8｜OTS 租車｜兩台車｜台幣暫估</th></tr>
+            <tr class="cost-group"><th colspan="4">11/3–11/8｜OTS 租車｜兩台車</th></tr>
             <tr>
               <th scope="row">第一台車｜DELICA D5</th>
               <td>車資 + 豪華安心險 + 幼兒座椅</td>
               <td>¥44,000 + ¥6,050 + ¥1,100 = ¥51,150</td>
-              <td>估 NT$10,102 <span class="cost-meta">車資約 NT$8,690｜保險約 NT$1,195｜座椅約 NT$217</span></td>
+              <td class="cost-empty"></td>
             </tr>
             <tr>
               <th scope="row">第二台車｜VOXY</th>
               <td>車資 + 豪華安心險</td>
               <td>¥46,750 + ¥6,050 = ¥52,800</td>
-              <td>估 NT$10,428 <span class="cost-meta">車資約 NT$9,233｜保險約 NT$1,195</span></td>
+              <td class="cost-empty"></td>
             </tr>
             <tr class="cost-subtotal-row">
-              <th scope="row">租車小計</th>
-              <td>2 台車｜不含油資、ETC 與停車費</td>
-              <td>¥103,950</td>
-              <td>估 NT$20,530 <span class="cost-meta">平均每台約 NT$10,265</span></td>
+              <th scope="row">租車含 ETC 小計</th>
+              <td>兩台車租金 + ETC 過路費</td>
+              <td>¥103,950 + ¥6,000 = ¥109,950</td>
+              <td>NT$23,129 <span class="cost-meta">實刷</span></td>
             </tr>
             <tr>
-              <th scope="row">高速公路過路費</th>
-              <td>依主行程估算｜每台約 ¥2,050 × 2 台</td>
-              <td>約 ¥4,100</td>
-              <td>估 NT$810 <span class="cost-meta">兩台車合計；11/5 名護晚餐走一般道路</span></td>
-            </tr>
-            <tr>
-              <th scope="row">eSIM 卡</th>
-              <td>NT$489 × 7 張</td>
+              <th scope="row">SIM 卡</th>
+              <td>KKday 購買｜6 人</td>
               <td class="cost-empty"></td>
-              <td>NT$3,423</td>
-            </tr>
-            <tr class="cost-total-row cost-average-row">
-              <th scope="row">平均每間每晚</th>
-              <td>3 間房 × 5 晚，換算每房每晚平均</td>
-              <td>¥170,160 ÷ 5 ÷ 3 = ¥11,344</td>
-              <td>約 NT$2,308／晚</td>
+              <td>NT$3,223</td>
             </tr>
             <tr class="cost-total-row">
               <th scope="row">目前已知總計</th>
-              <td>樂桃機票 + 北部住宿 + 那霸住宿 + 租車 + 過路費 + eSIM</td>
-              <td>租車 ¥103,950 + 過路費約 ¥4,100</td>
-              <td>估 NT$127,284</td>
+              <td>樂桃機票 + 北部住宿 + 那霸住宿 + 租車含 ETC + SIM 卡</td>
+              <td class="cost-empty"></td>
+              <td>NT$123,986</td>
             </tr>
             <tr class="cost-total-row cost-average-row">
               <th scope="row">平均每人</th>
-              <td>6天5夜沖繩機＋酒＋租車＋過路費＋eSIM｜估 NT$127,284 ÷ 7 人</td>
+              <td>已知總計 NT$123,986 ÷ 7 人</td>
               <td class="cost-empty"></td>
-              <td>約 NT$18,183／人</td>
+              <td>約 NT$17,712／人</td>
             </tr>
           </tbody>
         </table>
-        <p class="cost-alert">總計含樂桃機票、住宿、租車、七張 eSIM 與主行程高速公路過路費估算。11/5 晚餐改名護店，已移除原北谷往返兩車約 ¥2,920 過路費。其餘過路費沿用 OTS 普通車價表估算，台幣為匯率暫估；不含油資、停車、門票、餐費、餐廳訂位系統費與購物。</p>
+        <p class="cost-alert">總計不含油資、停車、門票、餐費、餐廳訂位系統費與購物。</p>
       </div>
     </section>
 

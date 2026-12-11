@@ -42,7 +42,7 @@ test('menus link to arrival guide and pre-registration does not imply check-in o
   assert.match(html, /到店入住尚未辦理/);
   assert.match(html, /不是實際訂房/);
   assert.match(html, /不等於已扣款/);
-  assert.match(html, /尚未扣款，入帳後更新/);
+  assert.match(html, /住宿實刷金額見<a href="#booking">旅費明細<\/a>/);
 });
 
 test('no credential URLs, reservation IDs, or private files are published', () => {
